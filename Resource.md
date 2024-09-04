@@ -5,7 +5,7 @@ logo-tsv
 https://drive.google.com/thumbnail?id=1tn1AIacso2dnDpkUvPPGWRmhRik3udP7
 
 banner
-https://drive.google.com/thumbnail?id=1XrwKIIBx9Orrkbsqz-BJ9RGeNII7zKhL
+https://drive.google.com/thumbnail?id=1r_XgfLw-NEWV4bo1mjCSOgN3AWjruboV
 
 logo-stu
 https://drive.google.com/thumbnail?id=1EigTI4RvSjBHLhuIuBEyB3987p2j7rYm
