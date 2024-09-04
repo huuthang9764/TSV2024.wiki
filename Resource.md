@@ -8,4 +8,13 @@ banner
 https://drive.google.com/thumbnail?id=1XrwKIIBx9Orrkbsqz-BJ9RGeNII7zKhL
 
 logo-stu
-https://drive.google.com/thumbnail?id=
+https://drive.google.com/thumbnail?id=1EigTI4RvSjBHLhuIuBEyB3987p2j7rYm
+
+logo-doan
+https://drive.google.com/thumbnail?id=1xcYUKNGzFPyhFiqPLTyEDfj1lLyh3xs0
+
+logo-hoi
+https://drive.google.com/thumbnail?id=1Ai6xqPyUdAY8bQM-7gQSyA8jBBpa24Lf
+
+logo-khoa
+https://drive.google.com/thumbnail?id=1pUul8HQDsMxT8zxzBuwJT-drAefKUSQ4
